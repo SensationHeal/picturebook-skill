@@ -1,0 +1,105 @@
+{
+  "title": "XX说明书",
+  "pages": [
+    {
+      "type": "cover",
+      "text": "XX说明书",
+      "image": "child_cover.png"
+    },
+    {
+      "type": "title_page",
+      "text": "爸爸妈妈你们好，\n我是XX。\n你们也可以叫我XX。\n这是我的说明书。\n如果你们愿意慢慢读，\n就会更懂我啦。",
+      "image": "child_title.png"
+    },
+    {
+      "type": "content",
+      "text": "我是XX。\n我现在还小。\n有时候，\n我会有一点害怕，\n有一点担心，\n有一点想哭。",
+      "image": "child_page01.png"
+    },
+    {
+      "type": "content",
+      "text": "我不是故意麻烦人。\n我只是有时候心里还不够稳。",
+      "image": "child_page02.png"
+    },
+    {
+      "type": "content",
+      "text": "有些事情，\n我不是不想做。\n我是会先偷偷想：\n“我会不会做不好呀？”",
+      "image": "child_page03.png"
+    },
+    {
+      "type": "content",
+      "text": "所以我有时候会说：\n“我不会。”\n“不是我。”\n“我不敢。”",
+      "image": "child_page04.png"
+    },
+    {
+      "type": "content",
+      "text": "如果我摔倒了，\n或者做错了，\n我会很怕你们怪我。",
+      "image": "child_page05.png"
+    },
+    {
+      "type": "content",
+      "text": "其实我最想听到的是：\n“没关系。”\n“我不是怪你。”\n“我先看看你。”",
+      "image": "child_page06.png"
+    },
+    {
+      "type": "content",
+      "text": "我很需要知道：\n有人陪我。\n有人不会凶我。\n我不会的时候，\n也是安全的。",
+      "image": "child_page07.png"
+    },
+    {
+      "type": "content",
+      "text": "如果你们能对我说：\n“XX，没关系。”\n“不会也可以。”\n“我陪你一点点来。”\n我就会安心很多很多。",
+      "image": "child_page08.png"
+    },
+    {
+      "type": "content",
+      "text": "我也很需要\n“我能行”的感觉。",
+      "image": "child_page09.png"
+    },
+    {
+      "type": "content",
+      "text": "如果你们让我先做一点点，\n再夸夸我，\n我就会慢慢相信：\n“原来我也是可以的。”",
+      "image": "child_page10.png"
+    },
+    {
+      "type": "content",
+      "text": "其实我也有很多很棒的地方：\n我会讲绘本。\n我会背古诗。\n我也想勇敢。\n我也想做好。",
+      "image": "child_page11.png"
+    },
+    {
+      "type": "content",
+      "text": "所以请不要只看到：\n我哭了，\n我怕了，\n我不会。",
+      "image": "child_page12.png"
+    },
+    {
+      "type": "content",
+      "text": "也请你们看看：\n我在努力。\n我在慢慢长大。\n我也有我发光的地方。",
+      "image": "child_page13.png"
+    },
+    {
+      "type": "content",
+      "text": "如果我不会，\n请不要一下子着急。",
+      "image": "child_page14.png"
+    },
+    {
+      "type": "content",
+      "text": "最好的办法是：\n帮我一点点，\n再让我自己做一点点。",
+      "image": "child_page15.png"
+    },
+    {
+      "type": "content",
+      "text": "这样我就会慢慢觉得：\n“原来我也能行。”",
+      "image": "child_page16.png"
+    },
+    {
+      "type": "content",
+      "text": "如果我害怕了，\n请先安稳我。\n如果我哭了，\n请先抱抱我。",
+      "image": "child_page17.png"
+    },
+    {
+      "type": "end",
+      "text": "爸爸妈妈，\n这就是我的说明书。\n请你们记住：\n先安稳我，\n再引导我。\n这样的话，\n我会越来越勇敢，\n越来越有信心，\n慢慢长成一个闪闪发光的XX。",
+      "image": "child_end.png"
+    }
+  ]
+}

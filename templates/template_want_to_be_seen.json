@@ -1,0 +1,105 @@
+{
+  "title": "XX说明书",
+  "pages": [
+    {
+      "type": "cover",
+      "text": "XX说明书",
+      "image": "child_cover.png"
+    },
+    {
+      "type": "title_page",
+      "text": "爸爸妈妈你们好，\n我是XX。\n你们也可以叫我XX。\n这是我的说明书。\n如果你们愿意慢慢读，\n就会更懂我啦。",
+      "image": "child_title.png"
+    },
+    {
+      "type": "content",
+      "text": "我是XX。\n我已经长大啦。\n我有很多自己的想法。",
+      "image": "child_page01.png"
+    },
+    {
+      "type": "content",
+      "text": "很多事情，\n我想自己选一选，\n自己试一试。",
+      "image": "child_page02.png"
+    },
+    {
+      "type": "content",
+      "text": "如果你们一下子\n就帮我决定好了，\n我有时候会不开心。",
+      "image": "child_page03.png"
+    },
+    {
+      "type": "content",
+      "text": "不是因为我故意不听话，\n是因为我也想说：\n“我想自己做主一点点。”",
+      "image": "child_page04.png"
+    },
+    {
+      "type": "content",
+      "text": "有时候，\n如果你们一直先看弟弟，\n我心里会有一点酸酸的。",
+      "image": "child_page05.png"
+    },
+    {
+      "type": "content",
+      "text": "我会想：\n“那我呢？”\n“你们有没有先看到我呀？”",
+      "image": "child_page06.png"
+    },
+    {
+      "type": "content",
+      "text": "这时候，\n我可能会发脾气。\n可能会说“我也要”。\n也可能会对弟弟不太友好。",
+      "image": "child_page07.png"
+    },
+    {
+      "type": "content",
+      "text": "其实我不是故意找麻烦。\n我是想告诉你们：\n“请先看看我。”",
+      "image": "child_page08.png"
+    },
+    {
+      "type": "content",
+      "text": "如果你们能先说：\n“XX，爸爸妈妈先看到你了。”\n我的心里就会舒服很多很多。",
+      "image": "child_page09.png"
+    },
+    {
+      "type": "content",
+      "text": "我很喜欢有选择的感觉。\n比如：\n先穿这件，还是那件？\n先看这本，还是那本？\n先洗澡，还是先换衣服？",
+      "image": "child_page10.png"
+    },
+    {
+      "type": "content",
+      "text": "你们给我一点点选择，\n我就会觉得：\n“原来我也是可以决定的。”",
+      "image": "child_page11.png"
+    },
+    {
+      "type": "content",
+      "text": "我也喜欢被你们相信。\n喜欢你们看到我的能干、\n我的想法、\n还有我的好。",
+      "image": "child_page12.png"
+    },
+    {
+      "type": "content",
+      "text": "因为我也有很多很棒的地方：\n我会想办法。\n我会表达。\n我有自己的主意。\n我有时候也会照顾弟弟。",
+      "image": "child_page13.png"
+    },
+    {
+      "type": "content",
+      "text": "所以请不要只看到我闹的时候。\n也看看我发光的时候。",
+      "image": "child_page14.png"
+    },
+    {
+      "type": "content",
+      "text": "如果我不开心了，\n你们可以先不要急着说我。",
+      "image": "child_page15.png"
+    },
+    {
+      "type": "content",
+      "text": "你们可以先问我：\n“XX，你是不是想让我先看到你？”\n“你是不是心里有点不舒服？”",
+      "image": "child_page16.png"
+    },
+    {
+      "type": "content",
+      "text": "如果你们先理解我，\n我会更容易安静下来。",
+      "image": "child_page17.png"
+    },
+    {
+      "type": "end",
+      "text": "爸爸妈妈，\n这就是我的说明书。\n请你们记住：\n先看见我，\n再来教我。\n这样的话，\n我会越来越开心，\n也会越来越像一个闪闪发光的XX。",
+      "image": "child_end.png"
+    }
+  ]
+}
